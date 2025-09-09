@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Biography</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #6C5A79);
+      margin: 0;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #ECFFE3;
+      box-shadow: 0 8px 20px #A3CAA8D4;
+      border-radius: 15px;
+      padding: 30px;
+      text-align: left;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .container:hover {
+      transform: scale(1.01);
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #2C3E50;
+      margin-bottom: 10px;
+    }
+
+    .motto {
+      font-style: initial;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #4CAF50;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-top: 25px;
+      color: #4CAF50;
+      font-size: 1.2rem;
+      border-bottom: 2px solid #eee;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p, ul {
+      margin: 10px 0;
+      color: #333333;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #D0FFE5;
+      margin: 5px 0;
+      padding: 8px 12px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    ul li:hover {
+      background: #d6f5e3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>My Biography</h1>
+    <p class="motto"><h2>“Be the goodness you seek in the world.”</h2></p>
+    <img src="images/20230711_103644.jpg" alt="Profile Picture">
+
+    <h2>Name</h2>
+    <p>Morriz D. Matabang</p>
+
+    <h2>Home Address</h2>
+    <p>#520 F Cadaing Comp., Sta. Quiteria, Caloocan City</p>
+
+    <h2>Educational Background</h2>
+    <ul>
+      <li>Elementary: Sta. Quiteria Elementary School</li>
+      <li>Junior High School: Talipapa High School</li>
+      <li>Senior High School: Ismael Mathay Senior High School</li>
+      <li>College: Bachelor of Science in Information Technology</li>
+    </ul>
+
+    <h2>Favorite Movie/s</h2>
+    <ul>
+      <li>Fallen Angels (1995)</li>
+      <li>Metropolis (2001)</li>
+      <li>Chungking Express</li>
+    </ul>
+
+    <h2>Favorite Sports</h2>
+    <ul>
+      <li>Boxing</li>
+      <li>Badminton</li>
+      <li>Swimming</li>
+    </ul>
+
+    <h2>Hobbies</h2>
+    <ul>
+      <li>Playing Instruments</li>
+      <li>Photography</li>
+      <li>Traveling</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <ul>
+      <li>Emotional Intelligence</li>
+      <li>Adaptability</li>
+      <li>Problem Solving</li>
+    </ul>
+  </div>
+</body>
+</html>
